@@ -1,8 +1,5 @@
-Welcome to the ego_shop wiki!
+Welcome to the Watermark wiki!
 
-Как установить мой проект
-git clone https://github.com/ego-web/ego_shop
-cd site
-bower i
-npm i
-gulp
+![bear](https://github.com/visermort/watermark/blob/master/source/readme/pic/project.png)
+
+Сервис поможет защитить авторское право на фотографии и изображения, размещённые в сети, посредством накладывания водяного знака.
